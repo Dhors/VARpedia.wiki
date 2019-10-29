@@ -6,7 +6,7 @@ TODO - display images to select
 
 cat *.jpg | ffmpeg -f image2pipe ...
 
-Change log
+# Change log
 
 ## 22.09.2019
 -Initial commit GitHub repository created
